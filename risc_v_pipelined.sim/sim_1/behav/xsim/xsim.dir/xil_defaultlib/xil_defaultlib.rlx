@@ -1,0 +1,25 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sim_1/new/Fetch_cycle_tb.v,1739130853,verilog,,,,Fetch_cycle_tb,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sim_1/new/tb.v,1739431165,verilog,,,,tb,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/ALU.v,1739352798,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/ALU_Decoder.v,,ALU,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/ALU_Decoder.v,1739294113,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Control_Unit_Top.v,,ALU_Decoder,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Control_Unit_Top.v,1739293972,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Data_Memory.v,,Control_Unit_Top,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Data_Memory.v,1739436158,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Decode_Cycle.v,,Data_Memory,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Decode_Cycle.v,1739434231,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Execute_cycle.v,,Decode_Cycle,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Execute_cycle.v,1739457168,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Fetch_cycle.v,,Execute_cycle,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Fetch_cycle.v,1739431639,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Instruction_memory.v,,Fetch_cycle,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Instruction_memory.v,1739275657,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Main_Decoder.v,,Instruction_memory,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Main_Decoder.v,1739294038,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Memory_cycle.v,,Main_Decoder,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Memory_cycle.v,1739363956,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Mux.v,,Memory_cycle,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Mux.v,1739096607,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Mux_3_by_1.v,,Mux,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Mux_3_by_1.v,1739432059,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/PC_Adder.v,,Mux_3_by_1,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/PC_Adder.v,1739113752,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/PC_module.v,,PC_Adder,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/PC_module.v,1739131630,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Pipeline_Top.v,,PC_module,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Pipeline_Top.v,1739388831,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Register_File.v,,Pipeline_Top,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Register_File.v,1739296664,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Sign_Extend.v,,Register_File,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Sign_Extend.v,1739297242,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Write_back.v,,Sign_Extend,,,,,,,,
+C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Write_back.v,1739432055,verilog,,C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sim_1/new/tb.v,,Write_back,,,,,,,,

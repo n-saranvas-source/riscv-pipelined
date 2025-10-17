@@ -1,0 +1,40 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/ALU_Decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Control_Unit_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Control_Unit_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Data_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Decode_Cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Decode_Cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Execute_cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Execute_cycle
+WARNING: [VRFC 10-2096] empty statement in sequential block [C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Execute_cycle.v:89]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Fetch_cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Fetch_cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Instruction_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Instruction_memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Main_Decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Main_Decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Memory_cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Memory_cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Mux_3_by_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux_3_by_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/PC_Adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC_Adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/PC_module.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC_module
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Pipeline_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Pipeline_Top
+WARNING: [VRFC 10-2379] empty port in module declaration [C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Pipeline_Top.v:4]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Register_File.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Register_File
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Sign_Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Sign_Extend
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sources_1/new/Write_back.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Write_back
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Saran/Desktop/VIVA/risc_v_pipelined/risc_v_pipelined.srcs/sim_1/new/tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb

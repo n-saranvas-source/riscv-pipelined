@@ -1,0 +1,27 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../risc_v_pipelined.srcs/sources_1/new/ALU.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/ALU_Decoder.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Control_Unit_Top.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Data_Memory.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Decode_Cycle.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Execute_cycle.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Fetch_cycle.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Instruction_memory.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Main_Decoder.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Memory_cycle.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Mux.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Mux_3_by_1.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/PC_Adder.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/PC_module.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Pipeline_Top.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Register_File.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Sign_Extend.v" \
+"../../../../risc_v_pipelined.srcs/sources_1/new/Write_back.v" \
+"../../../../risc_v_pipelined.srcs/sim_1/new/tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
